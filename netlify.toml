@@ -1,0 +1,13 @@
+# Static HTML/CSS/JS site — no framework, package manager or build step.
+# The repository root is published as-is so both `colo/` (main app) and
+# `portal_agil/` are served with their relative links intact.
+[build]
+  publish = "."
+  command = ""
+
+# There is no index.html at the repository root, so send visitors to the
+# Colo home page. A redirect (not a rewrite) keeps its relative links working.
+[[redirects]]
+  from = "/"
+  to = "/colo/In%C3%ADcio/Inicio.html"
+  status = 302
